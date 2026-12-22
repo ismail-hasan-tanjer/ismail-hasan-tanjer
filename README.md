@@ -1,120 +1,52 @@
+![Md. Ismail Hasan Tanjer](https://github.com/ismail-hasan-tanjer/ismail-hasan-tanjer/blob/main/Tanjer-Github%20Banner_20250401_190408_0000.jpg)
 
-![GitHub Banner](https://github.com/ismail-hasan-tanjer/ismail-hasan-tanjer/blob/main/Tanjer-Github%20Banner_20250401_190408_0000.jpg)
+# Md. Ismail Hasan Tanjer
 
-### Hi there, I'm [Md. Ismail Hasan Tanjer](https://github.com/ismail-hasan-tanjer) 
+Aspiring data scientist working with Python, SQL and Power BI. I build machine learning models on tabular data, check that their results hold up on unseen data, and present the findings in dashboards.
 
----
+[LinkedIn](https://www.linkedin.com/in/md-ismail-hasan-tanjer/) · [Portfolio](https://tanjerinfo.netlify.app/) · [Email](mailto:tanjerinfo@gmail.com)
 
-## 🚀 About Me
+## Projects
 
-🎓 **Data Scientist | AI & Machine Learning Enthusiast**  
-💡 Passionate about **AI, Data Science, Automation, and IT Solutions**  
-🌍 Open to **collaborations, research, and innovative projects**  
+### [Loan Default Prediction](https://github.com/ismail-hasan-tanjer/loan-default-prediction)
 
-With expertise in **Artificial Intelligence (AI), Machine Learning (ML), and Data Science**, I thrive on leveraging technology to solve real-world challenges. Additionally, I am expanding my skill set in **IoT & Automation** to create intelligent and interactive applications. My passion lies in **building scalable AI models and data-driven solutions** that make a meaningful impact.
+Predicts which of 148,670 loans will default. An early version scored 100% accuracy because the data leaked the answer. After removing the leaking columns, the model reaches a ROC-AUC of 0.729 on unseen loans and catches 60% of defaults.
 
----
+`Python` `scikit-learn` `pandas` `Power BI`
 
-## 💡 Skills & Technologies
+### [House Price Prediction](https://github.com/ismail-hasan-tanjer/house-price-prediction)
 
-🚀 **Programming Languages:**  
-Python, SQL, C, C++  
+Compares regression models on the California Housing dataset, using engineered features such as rooms per household. The best model, a Random Forest, has a test RMSE of about $72,700.
 
-📊 **Data Science & ML:**  
-Pandas, PySpark, NumPy, Scikit-Learn, TensorFlow, PyTorch  
+`Python` `scikit-learn` `XGBoost`
 
-🤖 **AI & Machine Learning:**  
-Large Language Models (LLMs), Neural Networks, Data Analysis  
+### [Stock Price App](https://github.com/ismail-hasan-tanjer/stock-market-price-prediction)
 
-📂 **Database Management:**  
-SQL, MySQL, PostgreSQL, MongoDB  
+A Streamlit app that downloads price history from Yahoo Finance, adds moving averages and RSI, and compares next-day predictions with actual prices.
 
-📈 **Data Visualization:**  
-Power BI, Excel  
+`Python` `Streamlit` `Plotly`
 
-🌐 **Web Technologies:**  
-HTML, CSS, JavaScript, Bootstrap, PHP with Laravel  
+### [Heart Disease Risk](https://github.com/ismail-hasan-tanjer/heart-risk-prediction)
 
-🛠 **DevOps & Tools:**  
-Azure, Git, GitHub, VS Code, Jupyter Notebook  
+Compares Random Forest, SVM and XGBoost classifiers for heart disease risk, with a Power BI report.
 
-⚡ **Other Skills:**  
-Data Visualization, Feature Engineering, Model Optimization, Big Data Analytics  
+`Python` `XGBoost` `Power BI`
 
-🎨 **Design & Productivity Tools:**  
-Adobe Illustrator, Photoshop, Canva, MS Office  
+## Skills
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/gatsby/gatsby-original.svg" title="Gatsby"  alt="Gatsby" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-</div>
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL |
+| Data analysis | pandas, NumPy, PySpark, Excel |
+| Machine learning | scikit-learn, XGBoost, feature engineering, model evaluation |
+| Visualization and apps | Power BI, Plotly, Matplotlib, Seaborn, Streamlit |
+| Databases | MySQL, PostgreSQL, MongoDB |
+| Learning now | Deep learning with TensorFlow and PyTorch |
 
----
+## Certifications
 
-## 📊 GitHub Stats & Contributions
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ismail-hasan-tanjer&show_icons=true&theme=radical" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismail-hasan-tanjer&theme=radical" alt="GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismail-hasan-tanjer&layout=compact&theme=radical" alt="Top Languages" width="49%" />
-</p>
-
----
-
-## 🌍 Connect With Me
-
-📩 **Email:** [tanjerinfo@gmail.com](mailto:tanjerinfo@gmail.com)  
-💼 **LinkedIn:** [Md. Ismail Hasan Tanjer](https://www.linkedin.com/in/ismail-hasan-tanjer/)  
-📢 **Medium:** [My Blog](#)   
-🌐 **Portfolio:** *(https://tanjerinfo.netlify.app/)*  
-
----
-
-## 🚀 Featured Projects
-
-🔹 [**Loan Default Prediction**](https://github.com/ismail-hasan-tanjer/loan-default-prediction) - A predictive ML model for identifying loan defaulters.  
-🤖 [**Sofwa-AI-Chatbot**](https://github.com/ismail-hasan-tanjer/sofwa-ai-chatbot) - An NLP-driven chatbot using deep learning.  
-📊 [**Stock Market Analysis**](https://github.com/ismail-hasan-tanjer/stock-market-analysis) - Data-driven insights on stock market trends.  
-🧠 [**Deep Learning Image Classifier**](https://github.com/ismail-hasan-tanjer/deep-learning-image-classifier) - A CNN model for image recognition.  
-
----
-
-## 🏆 Achievements & Certifications
-
-🎖️ **Machine Learning for Beginners** - Simplilearn  
-🎖️ **Power BI for Beginners** - Simplilearn  
-🎖️ **Introduction to Data Analytics** - LinkedIn Learning  
-🎖️ **Introduction to Applied Data Science** - Simplilearn  
-🎖️ **Data Science & Machine Learning Bootcamp** - Skill Jobs  
-
----
-
-## 🎯 Future Goals
-
-✅ Master **Deep Learning & Reinforcement Learning**  
-✅ Build & Deploy **Real-World AI Applications**  
-✅ Contribute to **Open-Source AI & Data Science Projects**  
-✅ Develop Advanced **Big Data & Cloud Computing Skills**  
-✅ Publish Research on **AI & Automation in Industry**  
-
----
-
-> **“Data is the new oil, but insight is the refinery.”** 🔥  
-
-<p align="center">✨ Thanks for visiting my GitHub! Keep innovating & keep learning! 🚀</p>
+- Data Science & Machine Learning Bootcamp, Skill Jobs
+- Introduction to Applied Data Science, Simplilearn
+- Machine Learning for Beginners, Simplilearn
+- Power BI for Beginners, Simplilearn
+- Introduction to Data Analytics, LinkedIn Learning
