@@ -16,19 +16,19 @@ Predicts which of 148,670 loans will default. An early version scored 100% accur
 
 ### [House Price Prediction](https://github.com/ismail-hasan-tanjer/house-price-prediction)
 
-Compares regression models on the California Housing dataset, using engineered features such as rooms per household. The best model, a Random Forest, has a test RMSE of about $72,700.
+Compares regression models on the California Housing dataset with cross-validation. The best model, Gradient Boosting, has a test RMSE of about $46,300 and an R² of 0.84.
 
 `Python` `scikit-learn` `XGBoost`
 
 ### [Stock Price App](https://github.com/ismail-hasan-tanjer/stock-market-price-prediction)
 
-A Streamlit app that downloads price history from Yahoo Finance, adds moving averages and RSI, and compares next-day predictions with actual prices.
+A Streamlit app that predicts the next day's closing price and tests the model against a naive forecast. The naive forecast wins, which shows why a high R² on prices can mislead.
 
 `Python` `Streamlit` `Plotly`
 
 ### [Heart Disease Risk](https://github.com/ismail-hasan-tanjer/heart-risk-prediction)
 
-Compares Random Forest, SVM and XGBoost classifiers for heart disease risk, with a Power BI report.
+Models reach 99% accuracy, but simply counting risk factors reaches 98%. The project shows that the dataset looks synthetic and why the score would not carry over to real patients.
 
 `Python` `XGBoost` `Power BI`
 
