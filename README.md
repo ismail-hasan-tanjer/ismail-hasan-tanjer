@@ -1,4 +1,4 @@
-![Md. Ismail Hasan Tanjer](https://github.com/ismail-hasan-tanjer/ismail-hasan-tanjer/blob/main/Tanjer-Github%20Banner_20250401_190408_0000.jpg)
+![Md. Ismail Hasan Tanjer: I help people trust their numbers](banner.png)
 
 # Md. Ismail Hasan Tanjer
 
