@@ -16,19 +16,19 @@ Predicts which of 148,670 loans will default. An early version scored 100% accur
 
 ### [House Price Prediction](https://github.com/ismail-hasan-tanjer/house-price-prediction)
 
-Compares regression models on the California Housing dataset with cross-validation. The best model, Gradient Boosting, has a test RMSE of about $44,500 and an R² of 0.85.
+Compares regression models on the California Housing dataset with cross-validation. The best model, Gradient Boosting, has a test RMSE of about $44,500 and an R² of 0.85. Holding out whole areas shows that the error rises by about a third in places the model has never seen.
 
 `Python` `scikit-learn` `XGBoost`
 
 ### [Stock Price App](https://github.com/ismail-hasan-tanjer/stock-market-price-prediction)
 
-A Streamlit app that predicts the next day's closing price and tests the model against a naive forecast. The naive forecast wins, which shows why a high R² on prices can mislead.
+A Streamlit app that predicts the next day's closing price and tests the model against a naive forecast. The naive forecast wins on prices, but a volatility model beats two simple forecasts in 23 of 24 tests.
 
 `Python` `Streamlit` `Plotly`
 
 ### [Heart Disease Risk](https://github.com/ismail-hasan-tanjer/heart-risk-prediction)
 
-Models reach 99% accuracy, but simply counting risk factors reaches 98%. The project shows that the dataset looks synthetic and why the score would not carry over to real patients.
+Models reach 99% accuracy, but simply counting risk factors reaches 98%. The dataset looks synthetic, so I repeated the work on 920 real patients from four hospitals, where accuracy is 75% to 81%.
 
 `Python` `XGBoost` `Power BI`
 
