@@ -14,6 +14,12 @@ Predicts which of 148,670 loans will default. An early version scored 100% accur
 
 `Python` `scikit-learn` `pandas` `Power BI`
 
+### [Late Delivery Analysis](https://github.com/ismail-hasan-tanjer/late-delivery-analysis)
+
+Loads 99,441 real orders into nine PostgreSQL tables and asks which ones arrive late. Comparing timestamps overstates the late rate at 8.1%; the correct figure is 6.8%. A model tested month by month on later orders finds 27% of late deliveries in the riskiest 10%.
+
+`PostgreSQL` `Python` `scikit-learn` `Power BI`
+
 ### [House Price Prediction](https://github.com/ismail-hasan-tanjer/house-price-prediction)
 
 Compares regression models on the California Housing dataset with cross-validation. The best model, Gradient Boosting, has a test RMSE of about $44,500 and an R² of 0.85. Holding out whole areas shows that the error rises by about a third in places the model has never seen.
